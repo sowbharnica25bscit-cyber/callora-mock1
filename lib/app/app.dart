@@ -25,6 +25,9 @@ class CalloraApp extends StatelessWidget {
       darkTheme: CalloraTheme.dark,
       themeMode: themeMode,
       initialRoute: initialRoute,
+      onGenerateInitialRoutes: (String routeName) => [
+        AppRouter.onGenerateRoute(RouteSettings(name: routeName)),
+      ],
       onGenerateRoute: AppRouter.onGenerateRoute,
     );
   }

@@ -10,7 +10,7 @@ void main() {
     await tester.pumpWidget(const CalloraApp());
     expect(find.text('Callora'), findsOneWidget);
 
-    await tester.tap(find.text('Continue'));
+    await tester.pump(const Duration(milliseconds: 1300));
     await tester.pumpAndSettle();
     expect(find.text('Sign In'), findsOneWidget);
 
