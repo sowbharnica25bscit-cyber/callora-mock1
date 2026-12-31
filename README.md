@@ -17,3 +17,6 @@
   - Built-in toggles for phone visibility, emergency medical sharing, and alert-time location sharing.
 - **Community Dashboard**
   - Central overview of community status, quick actions, recent alerts, pinned announcements, emergency contacts, and member availability.
+- **Emergency Contacts Directory**
+  - Categorized contacts (Medical, Fire, Police, Neighborhood Watch, Family) sorted by priority.
+  - One-tap Call and SMS actions, member assignments, and offline-cached access.
