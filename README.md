@@ -9,3 +9,6 @@
 - **Authentication**
   - Email/password, phone number, and Google sign-in flows.
   - Input validation, loading states, inline error feedback, and password recovery dialog.
+- **Community Onboarding**
+  - Join existing communities via invite code or invitation link.
+  - Search nearby groups or create a new community with an auto-generated join code.
