@@ -22,3 +22,5 @@
   - One-tap Call and SMS actions, member assignments, and offline-cached access.
 - **Contact Groups**
   - Role-gated management to organize members and emergency contacts into Neighbourhood, Family, Building, and Volunteer groups.
+- **Community Announcements**
+  - Text posts with media previews, categories, scheduling, pinning, author metadata, and read/unread status tracking.
