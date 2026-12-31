@@ -42,6 +42,40 @@
   - Serialized offline snapshot caching for emergency contacts, recent announcements, and incident instructions.
   - Centralized error handling, loading/empty/error state views, and opt-in PII-redacted analytics.
 
+## End Users
+
+- **Local Residents & Neighbors** — stay informed through community announcements, safety alerts, and one-tap emergency contacts.
+- **Families & Households** — organize trusted family contact groups, share medical notes selectively, and check in during incidents.
+- **Community Coordinators & Volunteers** — manage contact groups, coordinate meeting points and shelters, broadcast alerts, and assist members who mark **Need Assistance**.
+- **Community Admins & Moderators** — approve/decline invitations, assign roles, moderate messages and reports, issue warnings, and configure announcement permissions.
+
+## Technical Flow
+
+```mermaid
+flowchart TD
+    A["Splash Screen\n(SessionResolver)"] --> B{Session Status}
+    B -->|Unauthenticated| C["Auth Screen\n(Email / Phone / Google)"]
+    B -->|Needs Onboarding| D["3-Step Onboarding"]
+    B -->|Authenticated| E["Home Shell\n(Bottom Navigation)"]
+    C --> D
+    D --> E
+    D --> F["Community Onboarding\n(Invite Code / Link / Search / Create)"]
+    F --> E
+    E --> G["Dashboard\n(Alerts, Announcements, Status, Quick Actions)"]
+    E --> H["Community & Announcements\n(Pin, Schedule, Read Status)"]
+    E --> I["Emergency Contacts\n(Priority, Call/SMS, Offline Cache)"]
+    E --> J["Alerts & Safety Check-In\n(Severity, Confirm Safe)"]
+    E --> K["Profile & Privacy\n(Visibility Scopes, Medical Notes)"]
+    E --> L["Settings\n(Push Topics, Language/RTL, Accessibility)"]
+    E --> M["Additional Routes\n(Groups, Messaging, Map, Admin Tools)"]
+```
+
+1. **Startup & Routing:** `CalloraApp` loads light/dark `CalloraTheme` and routes through `AppRouter`, starting at `SplashScreen`. `SessionResolver` checks auth/onboarding status and redirects to Auth, Onboarding, or `HomeShell`.
+2. **Authentication & Community Setup:** Users authenticate via `AuthService` (Email/Password, Phone, or Google) with validation and recovery, complete onboarding, and join or create a community using an invite code, link, or search.
+3. **State & Core Services:** Feature screens consume local services for push notifications (`NotificationService`), offline JSON snapshots (`OfflineCacheService`), opt-in PII-redacted analytics/error logging (`TelemetryService`), and localization (`CalloraLocalizations`, including RTL Arabic).
+4. **Role-Based Coordination:** `UserRole` (`Member`, `Coordinator`, `Admin`) gates community management, contact groups, announcements, and moderation tools.
+5. **Emergency Readiness:** Members can broadcast/confirm alerts, update live safety status (**Safe**, **Need Assistance**, **Unavailable**), inspect meeting points/shelters on the community map, and access cached emergency contacts offline.
+
 ## Tech Stack & Project Structure
 
 ```text
