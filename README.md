@@ -12,3 +12,6 @@
 - **Community Onboarding**
   - Join existing communities via invite code or invitation link.
   - Search nearby groups or create a new community with an auto-generated join code.
+- **Member Profiles**
+  - Editable name, avatar photo selector, phone number, address/neighbourhood, emergency relationship, and medical notes.
+  - Built-in toggles for phone visibility, emergency medical sharing, and alert-time location sharing.
