@@ -24,6 +24,10 @@
 	<string>????</string>
 	<key>CFBundleVersion</key>
 	<string>$(FLUTTER_BUILD_NUMBER)</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Callora uses your location only when you opt in to share it during community alerts or emergency coordination.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>Callora uses the camera if you choose to add a profile photo or share an image in community updates.</string>
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
 	<key>UIApplicationSceneManifest</key>
