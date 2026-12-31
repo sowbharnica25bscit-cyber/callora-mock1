@@ -24,3 +24,5 @@
   - Role-gated management to organize members and emergency contacts into Neighbourhood, Family, Building, and Volunteer groups.
 - **Community Announcements**
   - Text posts with media previews, categories, scheduling, pinning, author metadata, and read/unread status tracking.
+- **Emergency Alerts**
+  - Urgent broadcast workflow with severity levels (Info, Warning, Critical), location, safety instructions, affected counts, and "Confirm Safe" tracking.
