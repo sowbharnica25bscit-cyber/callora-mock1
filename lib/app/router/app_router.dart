@@ -1,0 +1,42 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../features/alerts/alerts_screen.dart';
+import '../../features/auth/auth_screen.dart';
+import '../../features/community/community_screen.dart';
+import '../../features/contacts/contacts_screen.dart';
+import '../../features/dashboard/dashboard_screen.dart';
+import '../../features/onboarding/onboarding_screen.dart';
+import '../../features/profile/profile_screen.dart';
+import '../../features/settings/settings_screen.dart';
+import '../../features/splash/splash_screen.dart';
+import '../home_shell.dart';
+import 'app_routes.dart';
+
+/// Generates routes for all Callora destinations.
+abstract final class AppRouter {
+  static Route<dynamic> onGenerateRoute(RouteSettings settings) {
+    final Widget page = switch (settings.name) {
+      AppRoutes.splash => const SplashScreen(),
+      AppRoutes.auth => const AuthScreen(),
+      AppRoutes.onboarding => const OnboardingScreen(),
+      AppRoutes.home => const HomeShell(),
+      AppRoutes.dashboard => const DashboardScreen(),
+      AppRoutes.community => const CommunityScreen(),
+      AppRoutes.contacts => const ContactsScreen(),
+      AppRoutes.alerts => const AlertsScreen(),
+      AppRoutes.profile => const ProfileScreen(),
+      AppRoutes.settings => const SettingsScreen(),
+      _ => Scaffold(
+          appBar: AppBar(title: const Text('Page Not Found')),
+          body: Center(
+            child: Text('No route defined for "${settings.name}"'),
+          ),
+        ),
+    };
+
+    return MaterialPageRoute<dynamic>(
+      builder: (_) => page,
+      settings: settings,
+    );
+  }
+}

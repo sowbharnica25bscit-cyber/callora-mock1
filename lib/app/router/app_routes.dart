@@ -1,0 +1,13 @@
+/// Centralized named route constants for Callora.
+abstract final class AppRoutes {
+  static const String splash = '/';
+  static const String auth = '/auth';
+  static const String onboarding = '/onboarding';
+  static const String home = '/home';
+  static const String dashboard = '/dashboard';
+  static const String community = '/community';
+  static const String contacts = '/contacts';
+  static const String alerts = '/alerts';
+  static const String profile = '/profile';
+  static const String settings = '/settings';
+}
