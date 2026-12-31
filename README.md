@@ -6,3 +6,6 @@
 - **Splash & Onboarding Flow**
   - Animated splash screen that resolves authentication and onboarding status automatically.
   - 3-step onboarding explaining community coordination, emergency contacts, and safety alerts.
+- **Authentication**
+  - Email/password, phone number, and Google sign-in flows.
+  - Input validation, loading states, inline error feedback, and password recovery dialog.
