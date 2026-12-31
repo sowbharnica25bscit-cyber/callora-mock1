@@ -26,3 +26,5 @@
   - Text posts with media previews, categories, scheduling, pinning, author metadata, and read/unread status tracking.
 - **Emergency Alerts**
   - Urgent broadcast workflow with severity levels (Info, Warning, Critical), location, safety instructions, affected counts, and "Confirm Safe" tracking.
+- **Live Safety Status Check-In**
+  - Members can mark themselves **Safe**, **Need Assistance**, or **Unavailable** with optional notes during active incidents.
