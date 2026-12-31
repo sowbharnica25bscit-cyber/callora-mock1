@@ -11,6 +11,7 @@ abstract final class AppRoutes {
   static const String groups = '/groups';
   static const String alerts = '/alerts';
   static const String messaging = '/messaging';
+  static const String map = '/map';
   static const String profile = '/profile';
   static const String settings = '/settings';
 }
