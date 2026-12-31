@@ -18,7 +18,7 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.text('Welcome to Callora'), findsOneWidget);
 
-    await tester.tap(find.text('Go to Dashboard'));
+    await tester.tap(find.text('Skip'));
     await tester.pumpAndSettle();
     expect(find.text('Dashboard Overview'), findsOneWidget);
   });
