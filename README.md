@@ -20,3 +20,5 @@
 - **Emergency Contacts Directory**
   - Categorized contacts (Medical, Fire, Police, Neighborhood Watch, Family) sorted by priority.
   - One-tap Call and SMS actions, member assignments, and offline-cached access.
+- **Contact Groups**
+  - Role-gated management to organize members and emergency contacts into Neighbourhood, Family, Building, and Volunteer groups.
