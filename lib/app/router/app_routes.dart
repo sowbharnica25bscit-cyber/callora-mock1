@@ -13,6 +13,7 @@ abstract final class AppRoutes {
   static const String messaging = '/messaging';
   static const String map = '/map';
   static const String safetyStatus = '/safety-status';
+  static const String adminTools = '/admin-tools';
   static const String profile = '/profile';
   static const String settings = '/settings';
 }

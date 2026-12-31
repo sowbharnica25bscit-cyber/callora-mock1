@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../../features/admin/admin_tools_screen.dart';
 import '../../features/alerts/alerts_screen.dart';
 import '../../features/auth/auth_screen.dart';
 import '../../features/community/community_onboarding_screen.dart';
@@ -34,6 +35,7 @@ abstract final class AppRouter {
       AppRoutes.messaging => const MessagingScreen(),
       AppRoutes.map => const CommunityMapScreen(),
       AppRoutes.safetyStatus => const SafetyStatusScreen(),
+      AppRoutes.adminTools => const AdminToolsScreen(),
       AppRoutes.profile => const ProfileScreen(),
       AppRoutes.settings => const SettingsScreen(),
       _ => Scaffold(
