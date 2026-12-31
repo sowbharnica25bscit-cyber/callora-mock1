@@ -33,3 +33,37 @@
   - Private and group chat threads with read receipts, image attachments, timestamps, safety policy notice, and message flagging.
 - **Community Map & Safe Locations**
   - Visualizes community boundaries, meeting points, shelters, verified safe locations, and active incident markers with category filters.
+- **Admin & Moderator Tools**
+  - Approve or decline pending invitations, issue member warnings, resolve moderation reports, and manage announcement permissions.
+
+- **Privacy, Accessibility & Offline Support**
+  - Granular visibility controls (Only Me, Family Only, Community) for phone, address, location, and medical details.
+  - Localization support for English (LTR), Tamil (LTR), and Arabic (RTL), plus adjustable text scaling and screen-reader labels.
+  - Serialized offline snapshot caching for emergency contacts, recent announcements, and incident instructions.
+  - Centralized error handling, loading/empty/error state views, and opt-in PII-redacted analytics.
+
+## Tech Stack & Project Structure
+
+```text
+lib/
+├── app/            # App entry, navigation shell, and named router
+├── core/           # Constants, localization, models, services, theme, widgets
+└── features/       # admin, alerts, auth, community, contacts, dashboard,
+                    # groups, map, messaging, onboarding, privacy, profile,
+                    # safety, settings, splash
+```
+
+## Getting Started
+
+```bash
+flutter pub get
+flutter analyze lib test
+flutter test
+flutter run
+flutter build apk --release
+```
+
+## Release Artifacts
+
+- Android release APK: `build/app/outputs/flutter-apk/app-release.apk`
+- Release configuration & checklist: `docs/release-checklist.md`
