@@ -31,3 +31,5 @@
 - **Push Notifications & Messaging**
   - Topic-based notification toggles for emergency alerts, announcements, group messages, invitations, and account activity.
   - Private and group chat threads with read receipts, image attachments, timestamps, safety policy notice, and message flagging.
+- **Community Map & Safe Locations**
+  - Visualizes community boundaries, meeting points, shelters, verified safe locations, and active incident markers with category filters.
