@@ -6,6 +6,7 @@ import '../../features/community/community_onboarding_screen.dart';
 import '../../features/community/community_screen.dart';
 import '../../features/contacts/contacts_screen.dart';
 import '../../features/dashboard/dashboard_screen.dart';
+import '../../features/groups/contact_groups_screen.dart';
 import '../../features/onboarding/onboarding_screen.dart';
 import '../../features/profile/profile_screen.dart';
 import '../../features/settings/settings_screen.dart';
@@ -25,6 +26,7 @@ abstract final class AppRouter {
       AppRoutes.dashboard => const DashboardScreen(),
       AppRoutes.community => const CommunityScreen(),
       AppRoutes.contacts => const ContactsScreen(),
+      AppRoutes.groups => const ContactGroupsScreen(),
       AppRoutes.alerts => const AlertsScreen(),
       AppRoutes.profile => const ProfileScreen(),
       AppRoutes.settings => const SettingsScreen(),
