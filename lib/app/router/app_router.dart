@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../features/alerts/alerts_screen.dart';
 import '../../features/auth/auth_screen.dart';
+import '../../features/community/community_onboarding_screen.dart';
 import '../../features/community/community_screen.dart';
 import '../../features/contacts/contacts_screen.dart';
 import '../../features/dashboard/dashboard_screen.dart';
@@ -19,6 +20,7 @@ abstract final class AppRouter {
       AppRoutes.splash => const SplashScreen(),
       AppRoutes.auth => const AuthScreen(),
       AppRoutes.onboarding => const OnboardingScreen(),
+      AppRoutes.communityOnboarding => const CommunityOnboardingScreen(),
       AppRoutes.home => const HomeShell(),
       AppRoutes.dashboard => const DashboardScreen(),
       AppRoutes.community => const CommunityScreen(),
