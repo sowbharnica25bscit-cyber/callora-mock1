@@ -14,6 +14,7 @@ import '../../features/onboarding/onboarding_screen.dart';
 import '../../features/privacy/privacy_settings_screen.dart';
 import '../../features/profile/profile_screen.dart';
 import '../../features/safety/safety_status_screen.dart';
+import '../../features/settings/accessibility_settings_screen.dart';
 import '../../features/settings/settings_screen.dart';
 import '../../features/splash/splash_screen.dart';
 import '../home_shell.dart';
@@ -40,6 +41,7 @@ abstract final class AppRouter {
       AppRoutes.profile => const ProfileScreen(),
       AppRoutes.settings => const SettingsScreen(),
       AppRoutes.privacy => const PrivacySettingsScreen(),
+      AppRoutes.accessibility => const AccessibilitySettingsScreen(),
       _ => Scaffold(
           appBar: AppBar(title: const Text('Page Not Found')),
           body: Center(

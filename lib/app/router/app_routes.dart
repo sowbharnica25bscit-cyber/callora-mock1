@@ -17,4 +17,5 @@ abstract final class AppRoutes {
   static const String profile = '/profile';
   static const String settings = '/settings';
   static const String privacy = '/privacy';
+  static const String accessibility = '/accessibility';
 }
