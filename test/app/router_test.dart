@@ -14,7 +14,9 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.text('Sign In'), findsOneWidget);
 
-    await tester.tap(find.text('Continue to Onboarding'));
+    await tester.ensureVisible(find.text('Continue with Google'));
+    await tester.tap(find.text('Continue with Google'));
+    await tester.pump(const Duration(milliseconds: 100));
     await tester.pumpAndSettle();
     expect(find.text('Welcome to Callora'), findsOneWidget);
 
