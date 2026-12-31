@@ -16,4 +16,5 @@ abstract final class AppRoutes {
   static const String adminTools = '/admin-tools';
   static const String profile = '/profile';
   static const String settings = '/settings';
+  static const String privacy = '/privacy';
 }

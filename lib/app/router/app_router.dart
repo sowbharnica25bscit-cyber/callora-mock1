@@ -11,6 +11,7 @@ import '../../features/groups/contact_groups_screen.dart';
 import '../../features/map/community_map_screen.dart';
 import '../../features/messaging/messaging_screen.dart';
 import '../../features/onboarding/onboarding_screen.dart';
+import '../../features/privacy/privacy_settings_screen.dart';
 import '../../features/profile/profile_screen.dart';
 import '../../features/safety/safety_status_screen.dart';
 import '../../features/settings/settings_screen.dart';
@@ -38,6 +39,7 @@ abstract final class AppRouter {
       AppRoutes.adminTools => const AdminToolsScreen(),
       AppRoutes.profile => const ProfileScreen(),
       AppRoutes.settings => const SettingsScreen(),
+      AppRoutes.privacy => const PrivacySettingsScreen(),
       _ => Scaffold(
           appBar: AppBar(title: const Text('Page Not Found')),
           body: Center(
