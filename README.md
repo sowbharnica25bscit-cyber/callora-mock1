@@ -15,3 +15,5 @@
 - **Member Profiles**
   - Editable name, avatar photo selector, phone number, address/neighbourhood, emergency relationship, and medical notes.
   - Built-in toggles for phone visibility, emergency medical sharing, and alert-time location sharing.
+- **Community Dashboard**
+  - Central overview of community status, quick actions, recent alerts, pinned announcements, emergency contacts, and member availability.
